@@ -1,0 +1,14 @@
+baseURL: "https://blog.aaronsnerdhouse.com"
+languageCode: en-us
+title: Tech Dad's Homelab
+theme: Paper
+publishDir: public
+
+permalinks:
+  posts: /posts/:slug/
+
+frontmatter:
+  date: [date]
+  lastmod: [lastmod]
+  publishDate: [publishDate]
+  expiryDate: [expiryDate]
