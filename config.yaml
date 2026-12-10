@@ -1,4 +1,4 @@
-baseURL: "https://anh-blog.aaroncahill.workers.dev/"
+baseURL: "https://anh-blog.this-bytes.workers.dev/"
 languageCode: en-us
 title: Tech Dad's Homelab
 publishDir: public
