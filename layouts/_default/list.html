@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ if not .IsHome }}<h1>{{ .Title }}</h1>{{ end }}
+{{ .Content }}
+{{ $pages := cond .IsHome (where site.RegularPages "Section" "posts") .Pages }}
+<ul class="posts">
+{{ range $pages }}
+<li><a href="{{ .RelPermalink }}">{{ .Title }}</a><br><span class="meta">{{ .Date.Format "2 January 2006" }}{{ with .Description }} · {{ . }}{{ end }}</span></li>
+{{ else }}
+<li class="meta">No stories yet.</li>
+{{ end }}
+</ul>
+{{ end }}

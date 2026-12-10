@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ .Description | default site.Params.description }}">
+{{ with .OutputFormats.Get "rss" }}<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}">{{ end }}
+<style>
+:root{color-scheme:light dark;--fg:#222;--muted:#666;--bg:#fdfcf9;--accent:#a33}
+@media (prefers-color-scheme:dark){:root{--fg:#ddd;--muted:#999;--bg:#161616;--accent:#e77}}
+body{margin:0 auto;max-width:38rem;padding:2rem 1.25rem;font:1.15rem/1.7 Georgia,"Iowan Old Style",serif;color:var(--fg);background:var(--bg)}
+a{color:var(--accent)}header a{color:inherit;text-decoration:none;font-weight:bold}
+.meta{color:var(--muted);font-size:.9rem}ul.posts{list-style:none;padding:0}ul.posts li{margin:1.5rem 0}
+img{max-width:100%}pre{overflow-x:auto;font-size:.85rem}blockquote{margin-left:0;padding-left:1rem;border-left:3px solid var(--accent);color:var(--muted)}
+footer{margin-top:4rem;color:var(--muted);font-size:.85rem}
+</style>
+</head>
+<body>
+<header><a href="{{ site.Home.RelPermalink }}">{{ site.Title }}</a></header>
+<main>{{ block "main" . }}{{ end }}</main>
+<footer>{{ with site.Home.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}">RSS</a>{{ end }}</footer>
+</body>
+</html>
