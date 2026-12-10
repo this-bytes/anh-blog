@@ -1,7 +1,6 @@
 baseURL: "https://anh-blog.aaroncahill.workers.dev/"
 languageCode: en-us
 title: Tech Dad's Homelab
-theme: Paper
 publishDir: public
 
 permalinks:
