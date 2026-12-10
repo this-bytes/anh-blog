@@ -1,7 +1,6 @@
 ---
 title: "Welcome to Tech Dad's Homelab"
 date: 2026-04-28
-draft: true
 description: "The first post on our AI-powered homelab blog."
 slug: welcome
 author: "Tech Dad"
